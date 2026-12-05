@@ -2,7 +2,7 @@
 
 A browser-based DC circuit simulator built with plain HTML, CSS and JavaScript using an AI coding assistant.
 
-**Live demo:** https://fahad2212-arch.github.io/Dc-circuit-simulator
+**Live demo:** https://fahad2212-arch.github.io/Dc_circuit_simulation/
 
 ## Features
 - Place DC sources, resistors, wires and ground on a grid
